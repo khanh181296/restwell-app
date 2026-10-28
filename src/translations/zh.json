@@ -17,8 +17,10 @@
     "servings_other": "{{count}} 人份"
   },
   "tabs": {
-    "home": "首页",
-    "settings": "设置"
+    "home": "今晚",
+    "settings": "设置",
+    "sounds": "声音",
+    "stats": "统计"
   },
   "settings": {
     "title": "设置",
@@ -48,8 +50,10 @@
     "deleteDataMessage": "这台手机上的所有数据和设置都会被删除，且无法恢复。"
   },
   "reminders": {
-    "title": "{{app}} ✨",
-    "body": "你的每日时刻到了，点击打开。"
+    "title": "该睡觉啦 🌙",
+    "body": "放下手机，在 {{app}} 里点“去睡觉”。晚安好梦！",
+    "windDownTitle": "准备放松 😌",
+    "windDownBody": "还有 30 分钟就该睡了。调暗灯光，在 {{app}} 里放一段舒缓的声音。"
   },
   "validation": {
     "required": "此项为必填"
@@ -161,8 +165,8 @@
   },
   "welcome": {
     "languageTitle": "欢迎来到 {{app}}",
-    "languageHint": "让每天更轻松的小工具。请选择语言。",
-    "remindersHint": "每天一次温柔提醒",
+    "languageHint": "睡得更好，醒来更精神。选择你的语言。",
+    "remindersHint": "睡前温柔提醒",
     "next": "下一步",
     "start": "开始吧！"
   },
@@ -187,13 +191,89 @@
     "noEmail": "意见箱尚未设置。",
     "noMailApp": "找不到邮件应用，请发送到 {{email}}"
   },
-  "home": {
-    "title": "你好！👋",
-    "hint": "这里是 {{app}} 的家。每个 Wellbits 应用都从这里开始。"
-  },
   "meals": {
     "breakfast": "早餐",
     "lunch": "午餐",
     "dinner": "晚餐"
+  },
+  "sleep": {
+    "title": "今晚",
+    "streak_one": "连续 {{count}} 晚",
+    "streak_other": "连续 {{count}} 晚",
+    "since": "从 {{time}} 开始睡",
+    "alarmHint": "现在睡？把闹钟定在 {{time}}，在两个周期之间醒来",
+    "howWasIt": "睡得怎么样？",
+    "quality": {
+      "1": "很差",
+      "2": "一般",
+      "3": "不错",
+      "4": "很好"
+    },
+    "goToBed": "🌙  去睡觉",
+    "wakeUp": "☀️  我醒了",
+    "cancel": "取消，我还没睡",
+    "notSaved": "太短或太长，这一晚没有保存",
+    "saved": "已保存：你睡了 {{duration}}",
+    "lastNight": "昨晚",
+    "calculator": "睡眠周期计算器",
+    "modeWake": "想几点起",
+    "modeNow": "现在就睡",
+    "bedAt": "建议入睡时间",
+    "wakeAt": "建议闹钟时间",
+    "cycles_one": "{{count}} 个周期 · 睡 {{duration}}",
+    "cycles_other": "{{count}} 个周期 · 睡 {{duration}}",
+    "best": "推荐",
+    "cycleNote": "一个睡眠周期约 90 分钟，在周期之间醒来更轻松。已计入约 15 分钟入睡时间。",
+    "goalLink": "目标 {{duration}} · 睡觉时间和提醒",
+    "duration": "{{hours}}小时{{minutes}}分",
+    "durationHours": "{{hours}}小时",
+    "durationMinutes": "{{minutes}}分"
+  },
+  "sounds": {
+    "title": "助眠声音",
+    "pick": "选一个声音",
+    "hint": "关屏后继续播放，定时结束时慢慢变小再停止。",
+    "stopsIn": "{{time}} 后停止",
+    "noTimer": "一直播放到你停止",
+    "names": {
+      "rain": "雨声",
+      "ocean": "海浪",
+      "white": "白噪音",
+      "brown": "棕噪音",
+      "fan": "风扇",
+      "lullaby": "摇篮曲"
+    },
+    "timer": "定时关闭",
+    "minutes_one": "{{count}} 分钟",
+    "minutes_other": "{{count}} 分钟",
+    "forever": "不定时",
+    "volume": "音量",
+    "note": "所有声音均为 Restwell 原创，离线也能用。"
+  },
+  "stats": {
+    "title": "统计",
+    "days_one": "{{count}} 天",
+    "days_other": "{{count}} 天",
+    "average": "平均睡眠",
+    "met": "达标的晚上",
+    "bedtime": "平均入睡",
+    "wake": "平均起床",
+    "streak": "连续达标",
+    "quality": "已记录",
+    "chart": "每晚睡眠",
+    "goalLine": "目标 {{duration}}",
+    "nights": "最近记录",
+    "remove": "删除这一晚",
+    "empty": "还没有记录。今晚点“去睡觉”，早上点“我醒了”。"
+  },
+  "goal": {
+    "title": "睡眠目标",
+    "subtitle": "想睡多久、几点睡",
+    "hours": "每晚睡眠",
+    "hoursHint": "大多数成年人需要 7 到 9 小时。",
+    "bedtime": "睡觉时间",
+    "plan": "{{bedtime}} 上床 → 约 {{wake}} 起床",
+    "remind": "睡前提醒",
+    "remindHint": "{{windDown}} 放松，{{bedtime}} 睡觉"
   }
 }

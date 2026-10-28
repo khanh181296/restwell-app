@@ -10,7 +10,7 @@ Khi dùng {{APP}}, bạn đồng ý với các điều khoản này.
 
 ## Sức khoẻ và an toàn
 
-Mọi thông tin về sức khoẻ, dinh dưỡng hay vận động trong ứng dụng chỉ là hướng dẫn chung, không phải lời khuyên y tế. Hãy hỏi bác sĩ hoặc chuyên gia trước khi thay đổi chế độ ăn, tập luyện hay chăm sóc sức khoẻ, nhất là khi bạn đang mang thai, có bệnh lý hoặc chăm sóc trẻ nhỏ.
+Mọi thông tin về sức khoẻ, dinh dưỡng hay vận động trong ứng dụng chỉ là hướng dẫn chung, không phải lời khuyên y tế. Hãy hỏi bác sĩ hoặc chuyên gia trước khi thay đổi chế độ ăn, tập luyện hay chăm sóc sức khoẻ, nhất là khi bạn đang mang thai, có bệnh lý hoặc chăm sóc trẻ nhỏ. Restwell không phải thiết bị y tế và không chẩn đoán hay điều trị rối loạn giấc ngủ; nếu bạn thường xuyên ngủ kém, ngáy to hoặc rất mệt vào ban ngày, hãy đi khám bác sĩ.
 
 ## Nội dung
 

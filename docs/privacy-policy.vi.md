@@ -8,6 +8,10 @@ _Cập nhật lần cuối: {{DATE}}_
 
 Cài đặt, lịch sử và mọi thứ bạn nhập vào ứng dụng chỉ lưu trên điện thoại. Chúng tôi không có máy chủ nhận những dữ liệu này. Xoá ứng dụng, hoặc bấm **Xoá toàn bộ dữ liệu của tôi** trong Cài đặt, sẽ xoá hết.
 
+## Nhật ký giấc ngủ
+
+Giờ bạn đi ngủ, giờ thức dậy, đánh giá từng đêm, mục tiêu ngủ và giờ đi ngủ chỉ lưu trên điện thoại. Chúng không bao giờ được gửi cho chúng tôi, nhà quảng cáo hay công cụ phân tích. Restwell không dùng micro, cảm biến chuyển động, vị trí hay dịch vụ sức khoẻ nào như Health Connect. Âm thanh ru ngủ phát từ tệp có sẵn trong ứng dụng nên dùng được khi không có mạng.
+
 ## Quảng cáo (Google AdMob)
 
 Bản miễn phí hiển thị quảng cáo của Google AdMob. Để hiển thị và đo lường quảng cáo, Google có thể thu thập mã quảng cáo của thiết bị, vị trí gần đúng từ địa chỉ IP và cách bạn tương tác với quảng cáo.

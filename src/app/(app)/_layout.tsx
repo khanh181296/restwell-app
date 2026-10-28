@@ -20,6 +20,8 @@ export default function AppLayout() {
         name="index"
         options={{ title: t('tabs.home'), tabBarButtonTestID: 'tab-home' }}
       />
+      <Tabs.Screen name="sounds" options={{ title: t('tabs.sounds') }} />
+      <Tabs.Screen name="stats" options={{ title: t('tabs.stats') }} />
       <Tabs.Screen name="settings" options={{ title: t('tabs.settings') }} />
     </Tabs>
   )

@@ -18,8 +18,10 @@
     "servings_other": "{{count}} servings"
   },
   "tabs": {
-    "home": "Home",
-    "settings": "Settings"
+    "home": "Tonight",
+    "settings": "Settings",
+    "sounds": "Sounds",
+    "stats": "Stats"
   },
   "settings": {
     "title": "Settings",
@@ -49,8 +51,10 @@
     "deleteDataMessage": "All your data and settings on this phone will be deleted and can't be restored."
   },
   "reminders": {
-    "title": "{{app}} ✨",
-    "body": "Your daily moment is ready. Tap to open."
+    "title": "Time for bed 🌙",
+    "body": "Put the phone down and tap “Go to sleep” in {{app}}. Sweet dreams!",
+    "windDownTitle": "Start winding down 😌",
+    "windDownBody": "Bedtime in 30 minutes. Dim the lights and play a calm sound in {{app}}."
   },
   "validation": {
     "required": "This field is required"
@@ -162,8 +166,8 @@
   },
   "welcome": {
     "languageTitle": "Welcome to {{app}}",
-    "languageHint": "Small tools that make every day easier. Pick your language.",
-    "remindersHint": "A gentle daily reminder",
+    "languageHint": "Sleep better, wake up fresh. Pick your language.",
+    "remindersHint": "A gentle bedtime reminder",
     "next": "Next",
     "start": "Let’s go!"
   },
@@ -188,13 +192,89 @@
     "noEmail": "The feedback box is not set up yet.",
     "noMailApp": "No email app found. Write to us at {{email}}"
   },
-  "home": {
-    "title": "Hello! 👋",
-    "hint": "This is where {{app}} lives. Every Wellbits app starts here."
-  },
   "meals": {
     "breakfast": "Breakfast",
     "lunch": "Lunch",
     "dinner": "Dinner"
+  },
+  "sleep": {
+    "title": "Tonight",
+    "streak_one": "{{count}} night",
+    "streak_other": "{{count}} nights",
+    "since": "Asleep since {{time}}",
+    "alarmHint": "Going to bed now? Set your alarm for {{time}} to wake between cycles",
+    "howWasIt": "How did you sleep?",
+    "quality": {
+      "1": "Badly",
+      "2": "So-so",
+      "3": "Well",
+      "4": "Great"
+    },
+    "goToBed": "🌙  Go to sleep",
+    "wakeUp": "☀️  I’m awake",
+    "cancel": "Cancel, I’m not sleeping yet",
+    "notSaved": "Too short or too long to count, so this night was not saved",
+    "saved": "Saved: you slept {{duration}}",
+    "lastNight": "Last night",
+    "calculator": "Sleep cycle calculator",
+    "modeWake": "Wake up at",
+    "modeNow": "Sleep now",
+    "bedAt": "Go to bed at",
+    "wakeAt": "Set the alarm for",
+    "cycles_one": "{{count}} cycle · {{duration}} of sleep",
+    "cycles_other": "{{count}} cycles · {{duration}} of sleep",
+    "best": "Best",
+    "cycleNote": "A sleep cycle lasts about 90 minutes. Waking between cycles feels easier. Times include about 15 minutes to fall asleep.",
+    "goalLink": "Goal {{duration}} · bedtime and reminders",
+    "duration": "{{hours}}h {{minutes}}m",
+    "durationHours": "{{hours}}h",
+    "durationMinutes": "{{minutes}}m"
+  },
+  "sounds": {
+    "title": "Sleep sounds",
+    "pick": "Pick a sound",
+    "hint": "Sounds keep playing with the screen off and fade out on the timer.",
+    "stopsIn": "Stops in {{time}}",
+    "noTimer": "Plays until you stop it",
+    "names": {
+      "rain": "Rain",
+      "ocean": "Ocean",
+      "white": "White noise",
+      "brown": "Brown noise",
+      "fan": "Fan",
+      "lullaby": "Lullaby"
+    },
+    "timer": "Sleep timer",
+    "minutes_one": "{{count}} min",
+    "minutes_other": "{{count}} min",
+    "forever": "No timer",
+    "volume": "Volume",
+    "note": "All sounds are made for Restwell and work offline."
+  },
+  "stats": {
+    "title": "Stats",
+    "days_one": "{{count}} day",
+    "days_other": "{{count}} days",
+    "average": "Average sleep",
+    "met": "Nights on goal",
+    "bedtime": "Average bedtime",
+    "wake": "Average wake-up",
+    "streak": "Goal streak",
+    "quality": "Nights logged",
+    "chart": "Sleep per night",
+    "goalLine": "Goal {{duration}}",
+    "nights": "Recent nights",
+    "remove": "Delete this night",
+    "empty": "No nights yet. Tap “Go to sleep” tonight and “I’m awake” in the morning."
+  },
+  "goal": {
+    "title": "Sleep goal",
+    "subtitle": "How long you want to sleep and when to go to bed",
+    "hours": "Sleep each night",
+    "hoursHint": "Most adults need 7 to 9 hours.",
+    "bedtime": "Bedtime",
+    "plan": "In bed at {{bedtime}} → up around {{wake}}",
+    "remind": "Bedtime reminders",
+    "remindHint": "Wind down at {{windDown}}, bed at {{bedtime}}"
   }
 }

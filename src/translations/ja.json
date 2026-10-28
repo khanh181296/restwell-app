@@ -17,8 +17,10 @@
     "servings_other": "{{count}}人分"
   },
   "tabs": {
-    "home": "ホーム",
-    "settings": "設定"
+    "home": "今夜",
+    "settings": "設定",
+    "sounds": "サウンド",
+    "stats": "記録"
   },
   "settings": {
     "title": "設定",
@@ -48,8 +50,10 @@
     "deleteDataMessage": "この端末のすべてのデータと設定が削除され、元に戻せません。"
   },
   "reminders": {
-    "title": "{{app}} ✨",
-    "body": "今日の時間です。タップして開きましょう。"
+    "title": "そろそろ寝る時間 🌙",
+    "body": "スマホを置いて{{app}}で「おやすみ」をタップ。いい夢を!",
+    "windDownTitle": "リラックスタイム 😌",
+    "windDownBody": "就寝まであと30分。明かりを落として{{app}}で穏やかな音を流しましょう。"
   },
   "validation": {
     "required": "必須項目です"
@@ -161,8 +165,8 @@
   },
   "welcome": {
     "languageTitle": "{{app}}へようこそ",
-    "languageHint": "毎日を少し楽にする小さな道具。言語を選んでください。",
-    "remindersHint": "毎日のやさしいリマインダー",
+    "languageHint": "ぐっすり眠って、すっきり目覚めよう。言語を選んでください。",
+    "remindersHint": "寝る前のやさしいお知らせ",
     "next": "次へ",
     "start": "はじめよう！"
   },
@@ -187,13 +191,89 @@
     "noEmail": "ご意見箱はまだ設定されていません。",
     "noMailApp": "メールアプリが見つかりません。{{email}} までお送りください"
   },
-  "home": {
-    "title": "こんにちは！👋",
-    "hint": "ここが{{app}}のおうちです。Wellbitsのアプリはここから始まります。"
-  },
   "meals": {
     "breakfast": "朝ごはん",
     "lunch": "昼ごはん",
     "dinner": "夜ごはん"
+  },
+  "sleep": {
+    "title": "今夜",
+    "streak_one": "{{count}}日連続",
+    "streak_other": "{{count}}日連続",
+    "since": "{{time}}から睡眠中",
+    "alarmHint": "今から寝る? 周期の合間に起きるなら{{time}}にアラームを",
+    "howWasIt": "よく眠れましたか?",
+    "quality": {
+      "1": "よくない",
+      "2": "ふつう",
+      "3": "よく眠れた",
+      "4": "最高"
+    },
+    "goToBed": "🌙  おやすみ",
+    "wakeUp": "☀️  起きた",
+    "cancel": "キャンセル(まだ寝ない)",
+    "notSaved": "短すぎるか長すぎるため保存しませんでした",
+    "saved": "保存しました:{{duration}}眠りました",
+    "lastNight": "昨夜",
+    "calculator": "睡眠サイクル計算",
+    "modeWake": "起きたい時間",
+    "modeNow": "今すぐ寝る",
+    "bedAt": "寝る時間の目安",
+    "wakeAt": "アラームの目安",
+    "cycles_one": "{{count}}サイクル・{{duration}}の睡眠",
+    "cycles_other": "{{count}}サイクル・{{duration}}の睡眠",
+    "best": "おすすめ",
+    "cycleNote": "睡眠サイクルは約90分。サイクルの合間に起きると楽です。寝つくまでの約15分を含んでいます。",
+    "goalLink": "目標{{duration}}・就寝時間とお知らせ",
+    "duration": "{{hours}}時間{{minutes}}分",
+    "durationHours": "{{hours}}時間",
+    "durationMinutes": "{{minutes}}分"
+  },
+  "sounds": {
+    "title": "睡眠サウンド",
+    "pick": "サウンドを選ぶ",
+    "hint": "画面を消しても再生が続き、タイマーで少しずつ止まります。",
+    "stopsIn": "{{time}}後に停止",
+    "noTimer": "止めるまで再生",
+    "names": {
+      "rain": "雨",
+      "ocean": "波",
+      "white": "ホワイトノイズ",
+      "brown": "ブラウンノイズ",
+      "fan": "扇風機",
+      "lullaby": "子守歌"
+    },
+    "timer": "スリープタイマー",
+    "minutes_one": "{{count}}分",
+    "minutes_other": "{{count}}分",
+    "forever": "タイマーなし",
+    "volume": "音量",
+    "note": "すべてRestwellオリジナルの音で、オフラインでも使えます。"
+  },
+  "stats": {
+    "title": "記録",
+    "days_one": "{{count}}日",
+    "days_other": "{{count}}日",
+    "average": "平均睡眠",
+    "met": "目標達成",
+    "bedtime": "平均就寝",
+    "wake": "平均起床",
+    "streak": "連続達成",
+    "quality": "記録した夜",
+    "chart": "夜ごとの睡眠",
+    "goalLine": "目標{{duration}}",
+    "nights": "最近の記録",
+    "remove": "この記録を削除",
+    "empty": "まだ記録がありません。今夜「おやすみ」、朝に「起きた」をタップ。"
+  },
+  "goal": {
+    "title": "睡眠目標",
+    "subtitle": "どれだけ眠り、いつ寝るか",
+    "hours": "毎晩の睡眠",
+    "hoursHint": "多くの大人は7〜9時間の睡眠が必要です。",
+    "bedtime": "就寝時間",
+    "plan": "{{bedtime}}に布団へ → {{wake}}ごろ起床",
+    "remind": "就寝のお知らせ",
+    "remindHint": "{{windDown}}にリラックス、{{bedtime}}に就寝"
   }
 }

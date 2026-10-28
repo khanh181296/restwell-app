@@ -18,8 +18,10 @@
     "servings_other": "{{count}} người ăn"
   },
   "tabs": {
-    "home": "Trang chủ",
-    "settings": "Cài đặt"
+    "home": "Tối nay",
+    "settings": "Cài đặt",
+    "sounds": "Âm thanh",
+    "stats": "Thống kê"
   },
   "settings": {
     "title": "Cài đặt",
@@ -49,8 +51,10 @@
     "deleteDataMessage": "Toàn bộ dữ liệu và cài đặt trên máy này sẽ bị xoá và không khôi phục được."
   },
   "reminders": {
-    "title": "{{app}} ✨",
-    "body": "Đến giờ rồi nè. Chạm để mở app."
+    "title": "Đến giờ ngủ rồi 🌙",
+    "body": "Đặt điện thoại xuống và bấm “Đi ngủ” trong {{app}}. Ngủ ngon nhé!",
+    "windDownTitle": "Thư giãn trước khi ngủ 😌",
+    "windDownBody": "Còn 30 phút nữa là đến giờ ngủ. Giảm đèn và bật âm thanh êm dịu trong {{app}}."
   },
   "validation": {
     "required": "Không được để trống"
@@ -162,8 +166,8 @@
   },
   "welcome": {
     "languageTitle": "Chào mừng tới {{app}}",
-    "languageHint": "Công cụ nhỏ cho mỗi ngày nhẹ nhàng hơn. Chọn ngôn ngữ của bạn.",
-    "remindersHint": "Nhắc nhẹ mỗi ngày",
+    "languageHint": "Ngủ ngon hơn, thức dậy tươi tỉnh. Chọn ngôn ngữ của bạn.",
+    "remindersHint": "Nhắc nhẹ trước giờ ngủ",
     "next": "Tiếp tục",
     "start": "Bắt đầu thôi!"
   },
@@ -188,13 +192,89 @@
     "noEmail": "Hòm thư góp ý chưa được thiết lập.",
     "noMailApp": "Không tìm thấy ứng dụng email. Gửi cho tụi mình qua {{email}}"
   },
-  "home": {
-    "title": "Xin chào! 👋",
-    "hint": "Đây là nhà của {{app}}. Mọi app Wellbits đều bắt đầu từ đây."
-  },
   "meals": {
     "breakfast": "Bữa sáng",
     "lunch": "Bữa trưa",
     "dinner": "Bữa tối"
+  },
+  "sleep": {
+    "title": "Tối nay",
+    "streak_one": "{{count}} đêm",
+    "streak_other": "{{count}} đêm",
+    "since": "Đang ngủ từ {{time}}",
+    "alarmHint": "Đi ngủ bây giờ? Hẹn báo thức {{time}} để dậy giữa hai chu kỳ",
+    "howWasIt": "Bạn ngủ thế nào?",
+    "quality": {
+      "1": "Tệ",
+      "2": "Bình thường",
+      "3": "Ngon",
+      "4": "Rất ngon"
+    },
+    "goToBed": "🌙  Đi ngủ",
+    "wakeUp": "☀️  Tôi đã dậy",
+    "cancel": "Huỷ, tôi chưa ngủ",
+    "notSaved": "Giấc ngủ quá ngắn hoặc quá dài nên không được lưu",
+    "saved": "Đã lưu: bạn ngủ {{duration}}",
+    "lastNight": "Đêm qua",
+    "calculator": "Tính giờ ngủ theo chu kỳ",
+    "modeWake": "Muốn dậy lúc",
+    "modeNow": "Ngủ ngay",
+    "bedAt": "Nên đi ngủ lúc",
+    "wakeAt": "Nên hẹn báo thức lúc",
+    "cycles_one": "{{count}} chu kỳ · ngủ {{duration}}",
+    "cycles_other": "{{count}} chu kỳ · ngủ {{duration}}",
+    "best": "Tốt nhất",
+    "cycleNote": "Mỗi chu kỳ ngủ khoảng 90 phút. Dậy giữa hai chu kỳ sẽ đỡ mệt hơn. Đã tính sẵn khoảng 15 phút để chìm vào giấc ngủ.",
+    "goalLink": "Mục tiêu {{duration}} · giờ ngủ và nhắc nhở",
+    "duration": "{{hours}} giờ {{minutes}} phút",
+    "durationHours": "{{hours}} giờ",
+    "durationMinutes": "{{minutes}} phút"
+  },
+  "sounds": {
+    "title": "Âm thanh ru ngủ",
+    "pick": "Chọn một âm thanh",
+    "hint": "Âm thanh vẫn phát khi tắt màn hình và nhỏ dần rồi tắt theo hẹn giờ.",
+    "stopsIn": "Tắt sau {{time}}",
+    "noTimer": "Phát đến khi bạn tắt",
+    "names": {
+      "rain": "Mưa",
+      "ocean": "Sóng biển",
+      "white": "Tiếng ồn trắng",
+      "brown": "Tiếng ồn nâu",
+      "fan": "Quạt",
+      "lullaby": "Nhạc ru"
+    },
+    "timer": "Hẹn giờ tắt",
+    "minutes_one": "{{count}} phút",
+    "minutes_other": "{{count}} phút",
+    "forever": "Không hẹn",
+    "volume": "Âm lượng",
+    "note": "Mọi âm thanh do Restwell tự tạo và dùng được khi không có mạng."
+  },
+  "stats": {
+    "title": "Thống kê",
+    "days_one": "{{count}} ngày",
+    "days_other": "{{count}} ngày",
+    "average": "Ngủ trung bình",
+    "met": "Đêm đạt mục tiêu",
+    "bedtime": "Giờ ngủ trung bình",
+    "wake": "Giờ dậy trung bình",
+    "streak": "Chuỗi đạt mục tiêu",
+    "quality": "Số đêm đã ghi",
+    "chart": "Giấc ngủ mỗi đêm",
+    "goalLine": "Mục tiêu {{duration}}",
+    "nights": "Các đêm gần đây",
+    "remove": "Xoá đêm này",
+    "empty": "Chưa có đêm nào. Tối nay bấm “Đi ngủ”, sáng mai bấm “Tôi đã dậy”."
+  },
+  "goal": {
+    "title": "Mục tiêu ngủ",
+    "subtitle": "Bạn muốn ngủ bao lâu và đi ngủ lúc mấy giờ",
+    "hours": "Ngủ mỗi đêm",
+    "hoursHint": "Đa số người lớn cần ngủ 7 đến 9 tiếng.",
+    "bedtime": "Giờ đi ngủ",
+    "plan": "Lên giường lúc {{bedtime}} → dậy khoảng {{wake}}",
+    "remind": "Nhắc giờ đi ngủ",
+    "remindHint": "Thư giãn lúc {{windDown}}, đi ngủ lúc {{bedtime}}"
   }
 }

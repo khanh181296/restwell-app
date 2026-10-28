@@ -67,7 +67,7 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
     // Playback only: no microphone permission and no background audio service
     [
       'expo-audio',
-      { microphonePermission: false, recordAudioAndroid: false, enableBackgroundPlayback: false },
+      { microphonePermission: false, recordAudioAndroid: false, enableBackgroundPlayback: true },
     ],
     [
       'expo-splash-screen',

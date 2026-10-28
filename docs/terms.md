@@ -10,7 +10,7 @@ By using {{APP}} you agree to these terms.
 
 ## Health and safety
 
-Any health, nutrition or activity information in the app is general guidance, not medical advice. Talk to a doctor or other qualified professional before making changes to your diet, exercise or health routine, especially if you are pregnant, have a medical condition or are caring for a child.
+Any health, nutrition or activity information in the app is general guidance, not medical advice. Talk to a doctor or other qualified professional before making changes to your diet, exercise or health routine, especially if you are pregnant, have a medical condition or are caring for a child. Restwell is not a medical device and does not diagnose or treat sleep disorders; if you often sleep badly, snore loudly or feel very tired during the day, see a doctor.
 
 ## Content
 

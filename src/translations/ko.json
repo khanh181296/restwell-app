@@ -17,8 +17,10 @@
     "servings_other": "{{count}}인분"
   },
   "tabs": {
-    "home": "홈",
-    "settings": "설정"
+    "home": "오늘 밤",
+    "settings": "설정",
+    "sounds": "소리",
+    "stats": "통계"
   },
   "settings": {
     "title": "설정",
@@ -48,8 +50,10 @@
     "deleteDataMessage": "이 휴대폰의 모든 데이터와 설정이 삭제되며 복구할 수 없어요."
   },
   "reminders": {
-    "title": "{{app}} ✨",
-    "body": "오늘의 시간이에요. 눌러서 열어 보세요."
+    "title": "잘 시간이에요 🌙",
+    "body": "휴대폰을 내려놓고 {{app}}에서 “잠자기”를 눌러요. 좋은 꿈 꾸세요!",
+    "windDownTitle": "잠들 준비를 해요 😌",
+    "windDownBody": "30분 뒤 취침 시간이에요. 불을 낮추고 {{app}}에서 편안한 소리를 틀어 보세요."
   },
   "validation": {
     "required": "필수 입력 항목이에요"
@@ -161,8 +165,8 @@
   },
   "welcome": {
     "languageTitle": "{{app}}에 오신 걸 환영해요",
-    "languageHint": "하루를 조금 더 편하게 해 주는 작은 도구. 언어를 선택하세요.",
-    "remindersHint": "하루 한 번 부드러운 알림",
+    "languageHint": "더 잘 자고 상쾌하게 일어나요. 언어를 선택하세요.",
+    "remindersHint": "취침 전 부드러운 알림",
     "next": "다음",
     "start": "시작해요!"
   },
@@ -187,13 +191,89 @@
     "noEmail": "의견함이 아직 설정되지 않았어요.",
     "noMailApp": "이메일 앱이 없어요. {{email}}로 보내 주세요"
   },
-  "home": {
-    "title": "안녕하세요! 👋",
-    "hint": "여기가 {{app}}의 집이에요. 모든 Wellbits 앱은 여기서 시작해요."
-  },
   "meals": {
     "breakfast": "아침",
     "lunch": "점심",
     "dinner": "저녁"
+  },
+  "sleep": {
+    "title": "오늘 밤",
+    "streak_one": "{{count}}일 연속",
+    "streak_other": "{{count}}일 연속",
+    "since": "{{time}}부터 자는 중",
+    "alarmHint": "지금 자나요? 주기 사이에 깨도록 {{time}}에 알람을 맞추세요",
+    "howWasIt": "잘 잤나요?",
+    "quality": {
+      "1": "나빴어요",
+      "2": "보통",
+      "3": "잘 잤어요",
+      "4": "아주 잘 잤어요"
+    },
+    "goToBed": "🌙  잠자기",
+    "wakeUp": "☀️  일어났어요",
+    "cancel": "취소, 아직 안 자요",
+    "notSaved": "너무 짧거나 길어서 저장하지 않았어요",
+    "saved": "저장됨: {{duration}} 잤어요",
+    "lastNight": "어젯밤",
+    "calculator": "수면 주기 계산기",
+    "modeWake": "일어날 시간",
+    "modeNow": "지금 자기",
+    "bedAt": "잠자리에 들 시간",
+    "wakeAt": "알람 맞출 시간",
+    "cycles_one": "{{count}}주기 · {{duration}} 수면",
+    "cycles_other": "{{count}}주기 · {{duration}} 수면",
+    "best": "추천",
+    "cycleNote": "수면 주기는 약 90분이에요. 주기 사이에 깨면 덜 피곤해요. 잠드는 데 걸리는 약 15분을 포함했어요.",
+    "goalLink": "목표 {{duration}} · 취침 시간과 알림",
+    "duration": "{{hours}}시간 {{minutes}}분",
+    "durationHours": "{{hours}}시간",
+    "durationMinutes": "{{minutes}}분"
+  },
+  "sounds": {
+    "title": "수면 소리",
+    "pick": "소리를 골라요",
+    "hint": "화면이 꺼져도 계속 재생되고 타이머가 끝나면 서서히 꺼져요.",
+    "stopsIn": "{{time}} 후 꺼짐",
+    "noTimer": "멈출 때까지 재생",
+    "names": {
+      "rain": "빗소리",
+      "ocean": "파도",
+      "white": "백색 소음",
+      "brown": "브라운 노이즈",
+      "fan": "선풍기",
+      "lullaby": "자장가"
+    },
+    "timer": "수면 타이머",
+    "minutes_one": "{{count}}분",
+    "minutes_other": "{{count}}분",
+    "forever": "타이머 없음",
+    "volume": "음량",
+    "note": "모든 소리는 Restwell이 직접 만들었고 오프라인에서도 재생돼요."
+  },
+  "stats": {
+    "title": "통계",
+    "days_one": "{{count}}일",
+    "days_other": "{{count}}일",
+    "average": "평균 수면",
+    "met": "목표 달성 밤",
+    "bedtime": "평균 취침",
+    "wake": "평균 기상",
+    "streak": "연속 달성",
+    "quality": "기록한 밤",
+    "chart": "밤별 수면",
+    "goalLine": "목표 {{duration}}",
+    "nights": "최근 기록",
+    "remove": "이 기록 삭제",
+    "empty": "아직 기록이 없어요. 오늘 밤 “잠자기”, 아침에 “일어났어요”를 눌러요."
+  },
+  "goal": {
+    "title": "수면 목표",
+    "subtitle": "얼마나 자고 언제 잘지 정해요",
+    "hours": "매일 밤 수면",
+    "hoursHint": "대부분의 성인은 7~9시간이 필요해요.",
+    "bedtime": "취침 시간",
+    "plan": "{{bedtime}}에 누우면 → {{wake}}쯤 기상",
+    "remind": "취침 알림",
+    "remindHint": "{{windDown}}에 준비, {{bedtime}}에 취침"
   }
 }

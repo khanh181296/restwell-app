@@ -8,6 +8,10 @@ _Last updated: {{DATE}}_
 
 Your settings, history and everything you type into the app are stored only on your phone. We do not have servers that receive them. Deleting the app, or tapping **Delete all my data** in Settings, removes them.
 
+## Your sleep log
+
+The times you go to bed and wake up, how you rated each night, your sleep goal and bedtime are stored only on your phone. They are never sent to us, to advertisers or to analytics. Restwell does not use the microphone, motion sensors, location or any health service such as Health Connect. Sleep sounds play from files inside the app, so they work offline.
+
 ## Advertising (Google AdMob)
 
 The free version shows ads from Google AdMob. To show and measure ads, Google may collect your device's advertising ID, approximate location from your IP address, and how you interact with ads.

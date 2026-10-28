@@ -89,6 +89,13 @@ jest.mock('@/lib/reminders', () => ({
   dailyReminders: jest.fn(() => []),
 }))
 
+jest.mock('@/lib/monitoring', () => ({ captureError: jest.fn(), initMonitoring: jest.fn() }))
+
+jest.mock('expo-audio', () => ({
+  createAudioPlayer: jest.fn(() => ({ play: jest.fn(), pause: jest.fn(), replace: jest.fn() })),
+  setAudioModeAsync: jest.fn(() => Promise.resolve()),
+}))
+
 jest.mock('@/lib/sound', () => ({
   initSound: jest.fn(),
   playEffect: jest.fn(),

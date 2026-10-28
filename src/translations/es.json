@@ -18,8 +18,10 @@
     "servings_other": "{{count}} porciones"
   },
   "tabs": {
-    "home": "Inicio",
-    "settings": "Ajustes"
+    "home": "Esta noche",
+    "settings": "Ajustes",
+    "sounds": "Sonidos",
+    "stats": "Datos"
   },
   "settings": {
     "title": "Ajustes",
@@ -49,8 +51,10 @@
     "deleteDataMessage": "Todos tus datos y ajustes de este teléfono se borrarán y no se podrán recuperar."
   },
   "reminders": {
-    "title": "{{app}} ✨",
-    "body": "Es tu momento del día. Toca para abrir."
+    "title": "Hora de dormir 🌙",
+    "body": "Deja el móvil y toca “Dormir” en {{app}}. ¡Dulces sueños!",
+    "windDownTitle": "Empieza a relajarte 😌",
+    "windDownBody": "Faltan 30 minutos para dormir. Baja las luces y pon un sonido tranquilo en {{app}}."
   },
   "validation": {
     "required": "Este campo es obligatorio"
@@ -162,8 +166,8 @@
   },
   "welcome": {
     "languageTitle": "Bienvenido a {{app}}",
-    "languageHint": "Pequeñas herramientas para un día más fácil. Elige tu idioma.",
-    "remindersHint": "Un recordatorio diario suave",
+    "languageHint": "Duerme mejor y despierta con energía. Elige tu idioma.",
+    "remindersHint": "Un aviso suave antes de dormir",
     "next": "Siguiente",
     "start": "¡Vamos!"
   },
@@ -188,13 +192,89 @@
     "noEmail": "El buzón aún no está configurado.",
     "noMailApp": "No hay app de correo. Escríbenos a {{email}}"
   },
-  "home": {
-    "title": "¡Hola! 👋",
-    "hint": "Aquí vive {{app}}. Toda app de Wellbits empieza aquí."
-  },
   "meals": {
     "breakfast": "Desayuno",
     "lunch": "Almuerzo",
     "dinner": "Cena"
+  },
+  "sleep": {
+    "title": "Esta noche",
+    "streak_one": "{{count}} noche",
+    "streak_other": "{{count}} noches",
+    "since": "Durmiendo desde las {{time}}",
+    "alarmHint": "¿Te acuestas ya? Pon la alarma a las {{time}} para despertar entre ciclos",
+    "howWasIt": "¿Cómo has dormido?",
+    "quality": {
+      "1": "Mal",
+      "2": "Regular",
+      "3": "Bien",
+      "4": "Genial"
+    },
+    "goToBed": "🌙  Dormir",
+    "wakeUp": "☀️  Ya me desperté",
+    "cancel": "Cancelar, aún no duermo",
+    "notSaved": "Demasiado corta o larga para contar, así que no se guardó",
+    "saved": "Guardado: dormiste {{duration}}",
+    "lastNight": "Anoche",
+    "calculator": "Calculadora de ciclos de sueño",
+    "modeWake": "Despertar a las",
+    "modeNow": "Dormir ya",
+    "bedAt": "Acuéstate a las",
+    "wakeAt": "Pon la alarma a las",
+    "cycles_one": "{{count}} ciclo · {{duration}} de sueño",
+    "cycles_other": "{{count}} ciclos · {{duration}} de sueño",
+    "best": "Mejor",
+    "cycleNote": "Un ciclo de sueño dura unos 90 minutos. Despertar entre ciclos cuesta menos. Se incluyen unos 15 minutos para dormirse.",
+    "goalLink": "Objetivo {{duration}} · hora y avisos",
+    "duration": "{{hours}} h {{minutes}} min",
+    "durationHours": "{{hours}} h",
+    "durationMinutes": "{{minutes}} min"
+  },
+  "sounds": {
+    "title": "Sonidos para dormir",
+    "pick": "Elige un sonido",
+    "hint": "Siguen sonando con la pantalla apagada y se apagan poco a poco con el temporizador.",
+    "stopsIn": "Se apaga en {{time}}",
+    "noTimer": "Suena hasta que lo pares",
+    "names": {
+      "rain": "Lluvia",
+      "ocean": "Mar",
+      "white": "Ruido blanco",
+      "brown": "Ruido marrón",
+      "fan": "Ventilador",
+      "lullaby": "Nana"
+    },
+    "timer": "Temporizador",
+    "minutes_one": "{{count}} min",
+    "minutes_other": "{{count}} min",
+    "forever": "Sin límite",
+    "volume": "Volumen",
+    "note": "Todos los sonidos son propios de Restwell y funcionan sin conexión."
+  },
+  "stats": {
+    "title": "Datos",
+    "days_one": "{{count}} día",
+    "days_other": "{{count}} días",
+    "average": "Sueño medio",
+    "met": "Noches con objetivo",
+    "bedtime": "Hora media de dormir",
+    "wake": "Hora media de despertar",
+    "streak": "Racha de objetivo",
+    "quality": "Noches registradas",
+    "chart": "Sueño por noche",
+    "goalLine": "Objetivo {{duration}}",
+    "nights": "Noches recientes",
+    "remove": "Borrar esta noche",
+    "empty": "Aún no hay noches. Toca “Dormir” esta noche y “Ya me desperté” por la mañana."
+  },
+  "goal": {
+    "title": "Objetivo de sueño",
+    "subtitle": "Cuánto quieres dormir y a qué hora acostarte",
+    "hours": "Dormir cada noche",
+    "hoursHint": "La mayoría de los adultos necesita de 7 a 9 horas.",
+    "bedtime": "Hora de dormir",
+    "plan": "En la cama a las {{bedtime}} → arriba hacia las {{wake}}",
+    "remind": "Avisos para dormir",
+    "remindHint": "Relajarse a las {{windDown}}, cama a las {{bedtime}}"
   }
 }
