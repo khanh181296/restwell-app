@@ -55,39 +55,38 @@ export const useSleepSound = create<SoundState>()((set) => ({
   },
 }))
 
-let player: AudioPlayer | null = null
-let stopTimer: ReturnType<typeof setTimeout> | null = null
-let fade: ReturnType<typeof setInterval> | null = null
+/** How often the player reports its status; this also drives the sleep timer and fade-out */
+const STATUS_INTERVAL_MS = 500
 
-function clearTimers() {
-  if (stopTimer) clearTimeout(stopTimer)
-  if (fade) clearInterval(fade)
-  stopTimer = null
-  fade = null
+/**
+ * Volume the sleep timer allows at `now`: full until the fade-out, then lower and lower,
+ * and null once the time is up.
+ */
+export function timerVolume(endsAt: number | null, now: number, volume: number) {
+  if (endsAt === null) return volume
+  const left = endsAt - now
+  if (left <= 0) return null
+  return left >= FADE_OUT_MS ? volume : volume * (left / FADE_OUT_MS)
+}
+
+let player: AudioPlayer | null = null
+
+/**
+ * Android pauses JavaScript timers while the app is in the background, so a setTimeout
+ * would never stop the sound once the screen is off. The player's own status updates come
+ * from native code and keep arriving while it plays, so they drive the timer instead.
+ */
+function onStatus() {
+  const { endsAt, volume, playing } = useSleepSound.getState()
+  if (!player || !playing) return
+  const next = timerVolume(endsAt, Date.now(), volume)
+  if (next === null) stopSleepSound()
+  else if (Math.abs(player.volume - next) > 0.001) player.volume = next
 }
 
 function armTimer(minutes: number) {
-  clearTimers()
-  if (!minutes) {
-    useSleepSound.setState({ endsAt: null })
-    return
-  }
-  const endsAt = Date.now() + minutes * 60000
-  useSleepSound.setState({ endsAt })
-  stopTimer = setTimeout(() => fadeOut(), endsAt - Date.now() - FADE_OUT_MS)
-}
-
-function fadeOut() {
-  const current = player
-  if (!current) return stopSleepSound()
-  const start = current.volume
-  const steps = 40
-  let step = 0
-  fade = setInterval(() => {
-    step++
-    current.volume = Math.max(0, start * (1 - step / steps))
-    if (step >= steps) stopSleepSound()
-  }, FADE_OUT_MS / steps)
+  useSleepSound.setState({ endsAt: minutes ? Date.now() + minutes * 60000 : null })
+  if (player) player.volume = useSleepSound.getState().volume
 }
 
 /** Loops a sleep sound, keeps playing with the screen off, and stops after the chosen timer */
@@ -100,8 +99,10 @@ export async function playSleepSound(sound: SleepSound) {
       shouldPlayInBackground: true,
     })
     const { volume, timer } = useSleepSound.getState()
-    if (!player) player = createAudioPlayer(SLEEP_SOUNDS[sound])
-    else player.replace(SLEEP_SOUNDS[sound])
+    if (!player) {
+      player = createAudioPlayer(SLEEP_SOUNDS[sound], { updateInterval: STATUS_INTERVAL_MS })
+      player.addListener('playbackStatusUpdate', onStatus)
+    } else player.replace(SLEEP_SOUNDS[sound])
     player.loop = true
     player.volume = volume
     player.play()
@@ -113,7 +114,6 @@ export async function playSleepSound(sound: SleepSound) {
 }
 
 export function stopSleepSound() {
-  clearTimers()
   try {
     player?.pause()
     if (player) player.volume = useSleepSound.getState().volume
