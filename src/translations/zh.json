@@ -47,7 +47,8 @@
     "terms": "使用条款",
     "deleteData": "删除我的所有数据",
     "deleteDataConfirm": "删除所有数据？",
-    "deleteDataMessage": "这台手机上的所有数据和设置都会被删除，且无法恢复。"
+    "deleteDataMessage": "这台手机上的所有数据和设置都会被删除，且无法恢复。",
+    "about": "关于"
   },
   "reminders": {
     "title": "该睡觉啦 🌙",
@@ -275,5 +276,9 @@
     "plan": "{{bedtime}} 上床 → 约 {{wake}} 起床",
     "remind": "睡前提醒",
     "remindHint": "{{windDown}} 放松，{{bedtime}} 睡觉"
+  },
+  "about": {
+    "version": "版本 {{version}}",
+    "madeBy": "Wellbits Studio 用 💛 打造"
   }
 }
